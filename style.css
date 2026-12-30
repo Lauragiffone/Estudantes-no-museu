@@ -13,10 +13,16 @@ body{
 }
 
 .cabecalho{
-    padding: 2% 0 0 6%;
+    padding: 2% 0 1% 6%;
+    position: sticky;
+    top:0;
+    z-index: 1000;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+    background-color: #ffffff;
 }
 
 .cabecalho__menu{
+    width: 100%;
     display: flex;
     justify-content:space-around;
     gap: 25px;
@@ -103,11 +109,11 @@ body{
 
 .rodape{
     padding: 24px;
-    color: #fff;
-    background-color: #1557A0;
+    background-color: #fff;
     text-align: center;
     font-family: "Monteserrat" , sans-serif;
     font-size: 1rem;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
 }
 
 .apresentacao__img{
@@ -330,4 +336,16 @@ transform: scale(1.1);
     align-items: center;
     justify-content: space-between;
 
+}
+
+.img_rodape{
+    width: 50%;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+.inicio{
+position: fixed;
+bottom:20px;
+right: 20px;
+text-decoration: none;
 }
